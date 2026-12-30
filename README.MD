@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Brutality;Fullstack+Dev;Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+smithsz;Fullstack+Dev;Software+Engineer" alt="Typing SVG" />
 
   <p align="center">
     Transforming ideas into high-performance digital experiences. 
@@ -9,8 +9,8 @@
 
 
   <div align="center">
-  <a href="https://discord.com">
-    <img src="https://api.cee.bio/discord/user/discord-arts/1446885995130650714/card?badgesFrame=true&backgroundBrightness=000&moreBackgroundBlur=true" alt="Discord Status" width="500" />
+  <a href="https://lunarclient.cv">
+    <img src="./assets/banner.png" width="100%" alt="Banner"/>
   </a>
 </div>
 </div>
